@@ -32,6 +32,23 @@
 <meta property="og:title" content="Lightning Drew"/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://jonlknapp.github.io/Wolves_Basketball/wolves-basketball-2026-lightning-drew/index.html"/>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HPMRD7LV4N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HPMRD7LV4N');
+
+  document.addEventListener('playing', function (e) {
+    if (e.target.tagName !== 'AUDIO') return;
+    const src = e.target.currentSrc || e.target.src || 'unknown';
+    const trackName = decodeURIComponent(src.split('/').pop());
+    gtag('event', 'audio_play', {
+      track_name: trackName,
+      track_url: src
+    });
+  }, true);
+</script>
 
     </head>
     <body>
